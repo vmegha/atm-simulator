@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+.atm-header {
+  @apply flex justify-center items-center bg-transparent;
+  width: calc(100% + 50px);
+  position: relative;
+}
+
+.atm-header-img {
+  @apply w-full h-auto;
+}
+
+.atm-header-graffiti {
+  position: absolute;
+  right: 0;
+}

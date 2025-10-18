@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.pin-input {
+  @apply text-center text-black rounded-md p-2 w-28 border-2 border-blue-300 focus:outline-none;
+}
+
+.pin-submit {
+  @apply text-white rounded-md hover:bg-blue-700 transition-colors;
+  align-self: end;
+  padding: 2px 4px;
+}
+
+.pin-section {
+  @apply flex flex-col items-center justify-center;
+  padding: 24px 4px;
+  width: 100%;
+}

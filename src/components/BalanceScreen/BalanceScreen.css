@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.menu-text {
+  @apply text-center font-bold mb-4;
+  text-shadow: 0 0 2px #000;
+}
+
+.balance-link {
+  @apply text-white rounded-md hover:bg-blue-700 transition-colors;
+  align-self: end;
+  padding: 2px 4px;
+}
+
+.balance-section {
+  @apply flex flex-col items-center justify-center w-full;
+  padding: 16px 4px;
+}

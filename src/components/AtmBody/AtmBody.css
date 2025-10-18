@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+.atm-body {
+  @apply flex flex-col items-center justify-start bg-[#ebe9ec];
+  height: 100%;
+}
+
+.atm-screen-container {
+  @apply bg-[#f5f3e7] flex-col rounded-xl shadow-lg p-4 flex items-center;
+  width: 400px;
+  height: 100%;
+}
+
+.atm-screen {
+  @apply bg-[#7cb5e3] w-full h-[280px] rounded-md flex justify-center;
+  margin: 0 12px;
+  align-items: flex-start;
+}
+
+.atm-card-icon-container {
+  @apply flex;
+  margin: calc(var(--spacing) * 4) 0;
+}
+
+.atm-card-icon {
+  --logo-height: 21px;
+  --logo-width: 40px;
+  width: var(--logo-width);
+  height: var(--logo-height);
+  background: url('../../src/assets/creditcard_sprite.png') no-repeat;
+  background-size: 240px 42px;
+  
+  background-position-x: calc(var(--i) * -1 * var(--logo-width));
+  
+  /* Default (greyed) = bottom row */
+  background-position-y: calc(-1 * var(--logo-height));
+}
+
+.atm-card-icon.active {
+  background-position-y: 0; /* shift down by one frame height */
+}
+
+.graffiti-container {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 2px 64px 0 16px;
+}
+
+.graffiti-sticker {
+  margin-top: -16px;
+  max-height: 100%;
+}
+
+.atm-screen-buttons {
+  @apply flex justify-between;
+  width: 100%;
+
+}
+
+.side-buttons {
+  @apply flex flex-col gap-4 mb-4 justify-end;
+}
+
+.side-btn {
+  @apply bg-gray-300 w-10 h-7 rounded-md shadow-inner;
+}

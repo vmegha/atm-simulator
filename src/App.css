@@ -4,7 +4,7 @@
   .atm-wrapper-container {
     @apply flex items-center justify-center bg-[#a285b4];
     display: flex;
-    height: 100vh; /* Ensures the container takes full viewport height */
+    height: 100%;
     width: 100vw;
   }
 
@@ -14,32 +14,8 @@
     text-align: center; /* Centers text within the wrapper */
   }
 
-  .atm-header {
-    @apply w-full rounded-t-xl text-center relative shadow-md overflow-hidden;
-  }
-
-  .atm-header-image {
-    @apply max-h-full max-w-full;
-  }
-
-  .atm-body {
-    @apply flex items-center justify-center py-4 bg-[#ffffff];
-  }
-
-  .side-buttons {
-    @apply flex flex-col space-y-6;
-  }
-
-  /* Screen */
-  .atm-screen {
-    @apply bg-[#8fc3e0] border-4 border-[#dbe8f0] w-[300px] h-[240px] flex flex-col items-center justify-center text-white font-mono relative rounded shadow-md;
-  }
-
-  .action-buttons {
-    @apply px-4 py-2 rounded text-[#a285b4]
-  }
-
-  .screen-title {
-    @apply text-2xl font-bold mt-1;
+  .app-container {
+    @apply flex flex-col items-center justify-start bg-[#a17cb3] min-h-screen;
+    height: 100vh; /* Ensures the container takes full viewport height */
   }
 }

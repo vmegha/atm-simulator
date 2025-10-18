@@ -2,13 +2,15 @@
 // import { useATM } from './hooks/useATM';
 // import { PinEntry } from './components/PinEntry';
 import './App.css';
+import { AtmBody } from './components/AtmBody/AtmBody';
 // import type { Message } from './types';
 // import { CardList } from './components/CardList';
 // import { Controls } from './components/Controls';
 // import { BalancePanel } from './components/BalancePanel';
 // import { TransactionForm } from './components/TransactionForm';
 // import { TransactionHistory } from './components/TransactionHistory';
-import { AtmScreen } from './components/AtmScreen/AtmScreen';
+import { Header } from './components/Header/Header';
+// import MenuOptions from './components/MenuOptions';
 
 function App() {
   // const { data, reset, updateBalance } = useATM();
@@ -31,27 +33,24 @@ function App() {
   //     setMessage({ type: 'error', text: e.message });
   //   }
   // };
-
+  // const { state } = useATMContext();
   return (
-    <div className="atm-wrapper-container">
-      <div className="atm-centered-wrapper">
-        <div className="atm-header">
-          <div className="atm-header-image">
-            <img src="src/assets/atm_sign.png" width="500" height="600" />
-          </div>
-        </div>
+    <div className='atm-wrapper-container'>
+      <div className="app-container">
+        <Header />
+        <AtmBody />
         {/* <div className="atm-body">
-          <div className="side-buttons">
-            {[1, 2, 3, 4].map((i) => (
-              <div key={i} className="side-btn" />
-            ))}
+          <div className="atm-container">
+            {state.view === "menu" && <MenuOptions />}
+            {state.view === "pin" && <PinEntry />}
+            {state.view === "balance" && <BalanceScreen />}
+            {state.view === "deposit" && <DepositScreen />}
+            {state.view === "withdraw" && <WithdrawScreen />}
+            {state.view === "success" && <SuccessScreen />}
+
           </div>
         </div> */}
-        <div className="atm-body">
-          <AtmScreen/>
-        </div>
-      </div>
-      {/* <div>
+        {/* <div>
         <PinEntry correctPin={data.pinHash} onUnlock={handleUnlock} onReset={reset} setMessage={setMessage} />
         <CardList cards={data.cards} activeCard={activeCard} unlocked={unlocked} />
         <Controls mode={mode} setMode={setMode} unlocked={unlocked} />
@@ -67,6 +66,7 @@ function App() {
         )}
         <TransactionHistory transactions={data.transactions} />
       </div> */}
+      </div >
     </div>
   )
 }

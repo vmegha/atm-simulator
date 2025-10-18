@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+.amt-input {
+  @apply text-center text-black rounded-md p-2 w-28 border-2 border-blue-300 focus:outline-none;
+}
+
+.menu-text {
+  @apply text-center font-bold mb-4;
+  text-shadow: 0 0 2px #000;
+}
+
+.withdraw-btn {
+  @apply text-white rounded-md hover:bg-blue-700 transition-colors;
+  padding: 2px 4px;
+}
+
+.withdraw-btn-wrapper {
+  @apply flex w-full justify-between flex-1;
+  align-items: end;
+}
+
+.amount-section {
+  @apply flex flex-col items-center w-full h-full;
+  padding: 16px 4px;
+}
