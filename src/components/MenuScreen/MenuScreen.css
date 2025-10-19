@@ -1,11 +1,8 @@
 @import "tailwindcss";
 
 .menu-screen {
-  @apply flex flex-col text-white w-full;
+  @apply flex flex-col text-white w-full h-full justify-between py-3;
   font-family: "VT323", monospace;
-  height: 100%;
-  justify-content: space-between;
-  padding: 16px 4px;
 }
 
 .menu-text {
@@ -14,19 +11,15 @@
 }
 
 .menu-options {
-  @apply flex flex-col gap-4;
-  justify-content: space-between;
-  flex-direction: column-reverse;
+  @apply flex gap-4 justify-between flex-col-reverse;
 }
 
 .menu-row {
-  @apply flex justify-between;
-  flex-direction: row-reverse;
+  @apply flex justify-between flex-row-reverse;
 }
 
 .menu-button {
-  @apply text-white rounded-md hover:bg-blue-700 transition-colors;
-  padding: 2px 4px;
+  @apply text-white rounded-md hover:bg-blue-700 transition-colors py-0.5 px-2 relative;
 }
 
 .pin-input {
@@ -35,4 +28,12 @@
 
 .menu-link {
   @apply underline text-white hover:text-blue-200 transition duration-150;
+}
+
+.button-label {
+  @apply after:content-[''] after:absolute after:top-1/2 after:w-1.5 after:h-[2px] after:bg-white after:-translate-y-1/2 group-hover:after:bg-white after:right-0;
+}
+
+.line-left {
+  @apply after:left-0;
 }

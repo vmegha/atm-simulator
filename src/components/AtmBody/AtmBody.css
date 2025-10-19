@@ -1,29 +1,24 @@
 @import "tailwindcss";
 
 .atm-body {
-  @apply flex flex-col items-center justify-start bg-[#ebe9ec];
-  height: 100%;
+  @apply flex flex-col items-center justify-start bg-[#ebe9ec] h-full;
 }
 
 .atm-screen-container {
-  @apply bg-[#f5f3e7] flex-col rounded-xl shadow-lg p-4 flex items-center;
+  @apply bg-[#f5f3e7] flex-col rounded-xl shadow-lg p-4 flex items-center h-full;
   width: 400px;
-  height: 100%;
 }
 
 .atm-screen {
-  @apply bg-[#7cb5e3] w-full h-[280px] rounded-md flex justify-center;
-  margin: 0 12px;
-  align-items: flex-start;
+  @apply bg-[#7cb5e3] w-full h-[280px] rounded-md flex justify-center items-start border-gray-400 border-4 border-solid;
 }
 
 .atm-card-icon-container {
-  @apply flex;
-  margin: calc(var(--spacing) * 4) 0;
+  @apply flex my-4;
 }
 
 .atm-card-icon {
-  --logo-height: 21px;
+  --logo-height: 24px;
   --logo-width: 40px;
   width: var(--logo-width);
   height: var(--logo-height);
@@ -41,22 +36,15 @@
 }
 
 .graffiti-container {
-  display: flex;
-  width: 100%;
-  justify-content: space-between;
-  align-items: flex-start;
-  padding: 2px 64px 0 16px;
+  @apply flex w-full justify-between items-start pt-1 pr-14 pb-0 pl-4; 
 }
 
 .graffiti-sticker {
-  margin-top: -16px;
-  max-height: 100%;
+  @apply max-h-full -mt-4;
 }
 
 .atm-screen-buttons {
-  @apply flex justify-between;
-  width: 100%;
-
+  @apply flex justify-between w-full;
 }
 
 .side-buttons {
@@ -65,4 +53,16 @@
 
 .side-btn {
   @apply bg-gray-300 w-10 h-7 rounded-md shadow-inner;
+}
+
+.side-btn-line-wrapper {
+  @apply relative w-3;
+}
+
+.side-btn-line {
+  @apply after:content-[''] after:absolute after:top-1/2 after:left-0 after:w-3 after:h-[2px] after:bg-gray-400 after:-translate-y-1/2 group-hover:after:bg-gray-500;
+}
+
+.side-btn-wrapper {
+  @apply flex;
 }

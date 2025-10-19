@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 .amt-input {
-  @apply text-center text-black rounded-md p-2 w-28 border-2 border-blue-300 focus:outline-none;
+  @apply text-center text-black rounded-md p-2 w-35 border-2 border-blue-300 focus:outline-none;
 }
 
 .menu-text {
@@ -10,16 +10,13 @@
 }
 
 .withdraw-btn {
-  @apply text-white rounded-md hover:bg-blue-700 transition-colors;
-  padding: 2px 4px;
+  @apply text-white rounded-md hover:bg-blue-700 transition-colors py-0.5 px-2 relative;
 }
 
 .withdraw-btn-wrapper {
-  @apply flex w-full justify-between flex-1;
-  align-items: end;
+  @apply flex w-full justify-between flex-1 items-end;
 }
 
-.amount-section {
-  @apply flex flex-col items-center w-full h-full;
-  padding: 16px 4px;
+.withdraw-error {
+  @apply text-red-500;
 }

@@ -2,20 +2,15 @@
 
 @layer components {
   .atm-wrapper-container {
-    @apply flex items-center justify-center bg-[#a285b4];
-    display: flex;
-    height: 100%;
-    width: 100vw;
+    @apply flex items-center justify-center bg-[#a285b4] h-full w-screen;
   }
 
   .atm-centered-wrapper {
-    padding: 20px;
+    @apply p-5 text-center;
     border-radius: 8px;
-    text-align: center; /* Centers text within the wrapper */
   }
 
   .app-container {
-    @apply flex flex-col items-center justify-start bg-[#a17cb3] min-h-screen;
-    height: 100vh; /* Ensures the container takes full viewport height */
+    @apply flex flex-col items-center justify-start bg-[#a17cb3] min-h-screen h-screen;
   }
 }

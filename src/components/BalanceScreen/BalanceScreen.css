@@ -6,12 +6,9 @@
 }
 
 .balance-link {
-  @apply text-white rounded-md hover:bg-blue-700 transition-colors;
-  align-self: end;
-  padding: 2px 4px;
+  @apply text-white rounded-md hover:bg-blue-700 transition-colors self-end py-0.5 px-2 relative;
 }
 
 .balance-section {
-  @apply flex flex-col items-center justify-center w-full;
-  padding: 16px 4px;
+  @apply flex flex-col items-center justify-center w-full py-3;
 }

@@ -4,14 +4,26 @@
   @apply text-center text-black rounded-md p-2 w-28 border-2 border-blue-300 focus:outline-none;
 }
 
-.pin-submit {
-  @apply text-white rounded-md hover:bg-blue-700 transition-colors;
-  align-self: end;
-  padding: 2px 4px;
+.pin-btn {
+  @apply text-white rounded-md hover:bg-blue-700 transition-colors self-end py-0.5 px-2 relative;
 }
 
 .pin-section {
-  @apply flex flex-col items-center justify-center;
-  padding: 24px 4px;
-  width: 100%;
+  @apply flex flex-col items-center justify-center w-full h-full py-3;
+}
+
+.pin-details {
+  @apply mb-2;
+}
+
+.pin-btn-wrapper {
+  @apply flex w-full justify-between flex-1 items-end;
+}
+
+.pin-error {
+  @apply text-red-500;
+}
+
+.cardNumberInput {
+  @apply border p-1 w-full mt-1 rounded;
 }

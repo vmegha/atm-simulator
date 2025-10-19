@@ -10,7 +10,7 @@ export const BalanceScreen: React.FC = () => {
             <p className="menu-text">Your Balance:</p>
             <p className="menu-text">CHF {state.balance.toFixed(2)}</p>
             <button className="balance-link" onClick={() => dispatch({ type: "SHOW_MENU" })}>
-                Back to Menu
+                <span className="button-label">Back to Menu</span>
             </button>
         </div>
     );

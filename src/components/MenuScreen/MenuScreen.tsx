@@ -24,8 +24,8 @@ const MenuScreen: React.FC = () => {
             case "enterPin":
                 dispatch({ type: "SELECT_PIN" });
                 break;
-            case "reenterPin":
-                // dispatch({ type: "SELECT_PIN" });
+            case "re-enterPin":
+                dispatch({ type: "SELECT_PIN" });
                 break;
             case "withdrawCash":
                 dispatch({ type: "SELECT_TRANSACTION", payload: "withdraw" })
@@ -37,7 +37,8 @@ const MenuScreen: React.FC = () => {
                 dispatch({ type: "SHOW_BALANCE" });
                 break;
             case "exit":
-                alert("Exiting ATM...");
+                // alert("Exiting ATM...");
+                dispatch({type: "RESET"});
                 break;
         }
     };
@@ -61,9 +62,9 @@ const MenuScreen: React.FC = () => {
 
     return (
         <div className="menu-screen">
-            <p className="menu-text">
+            <p aria-live="polite" className="menu-text">
                 {state.isAuthenticated
-                    ? "Hi Peter Parker!"
+                    ? `Hi ${state.userName}!`
                     : "Welcome to the ATM!"}
                 <br />
                 {state.isAuthenticated ? "Please make a choice..." : ''}
@@ -71,15 +72,14 @@ const MenuScreen: React.FC = () => {
             <div className="menu-options">
                 {rows.map((row, rowIndex) => (
                     <div key={rowIndex} className="menu-row">
-                        {row.map(option => (
+                        {row.map((option, optionIndex) => (
                             <button
                                 key={option.id}
                                 className="menu-button"
                                 onClick={() => handleOptionClick(option.id)}>
-                                {option.label}
+                                <span className={`button-label ${optionIndex % 2 ? 'line-left' : ''}`}>{option.label}</span>
                             </button>
                         ))}
-                        {/* {row.length === 1 && <div className="flex-1" />} Empty space for alignment */}
                     </div>
                 ))}
             </div>
